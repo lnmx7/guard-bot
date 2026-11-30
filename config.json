@@ -1,0 +1,9 @@
+{
+  "token": "ضع توكن البوت هنا",
+  "automod": true,
+  "spamMessages": 5,
+  "spamSeconds": 5,
+  "spamTimeoutMinutes": 5,
+  "warnLimit": 3,
+  "warnTimeoutMinutes": 60
+}

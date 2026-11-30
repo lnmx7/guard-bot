@@ -1,0 +1,17 @@
+{
+  "name": "guard-bot",
+  "version": "1.0.0",
+  "description": "بوت إدارة وحماية لديسكورد: حظر، طرد، ميوت، تحذيرات، مسح، قفل، وحماية ضد الروابط والسبام | Discord moderation & protection bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Dark Studio",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.0"
+  }
+}
