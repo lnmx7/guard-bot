@@ -2,7 +2,7 @@
 
 > A complete moderation and protection bot for Discord servers: ban, kick, timeout and message cleanup, a warning system with automatic timeout, channel lock and slowmode, and automatic protection against links, spam and mass mentions, with a log of every action. It also has /automod to change the spam and warning limits from inside Discord without a restart.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/guard-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/guard_bot.zip)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/guard-bot) · [⬇️ Download / تحميل](https://lnmxapp.com/files/guard_bot.zip)
 
 **Version:** 1.1.0  
 **Language:** JavaScript  
@@ -42,6 +42,6 @@ node index.js
 بوت إدارة وحماية شامل لسيرفرات ديسكورد: حظر وطرد وإسكات ومسح رسائل، نظام تحذيرات بإسكات تلقائي، قفل الرومات والوضع البطيء، وحماية تلقائية ضد الروابط والسبام والمنشن الجماعي مع سجل لكل الإجراءات. وفيه أمر /automod لتعديل حدود السبام والتحذيرات من داخل ديسكورد بدون إعادة تشغيل.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/guard-bot/releases)
